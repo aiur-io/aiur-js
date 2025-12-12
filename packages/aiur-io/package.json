@@ -1,0 +1,32 @@
+{
+  "name": "aiur-io",
+  "version": "1.0.0",
+  "description": "Unified JavaScript/TypeScript entrypoint for the Aiur platform. Re-exports @aiur-io/core, @aiur-io/react, and @aiur-io/next.",
+  "private": false,
+  "license": "MIT",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@aiur-io/core": "workspace:*",
+    "@aiur-io/react": "workspace:*",
+    "@aiur-io/next": "workspace:*"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

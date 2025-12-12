@@ -1,0 +1,8 @@
+{
+  "name": "aiur-consumer-typecheck",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "aiur-io": "workspace:*"
+  }
+}

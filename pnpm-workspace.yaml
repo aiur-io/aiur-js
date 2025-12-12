@@ -1,0 +1,6 @@
+packages:
+  - "packages/aiur-io"
+  - "packages/core"
+  - "packages/react"
+  - "packages/next"
+  - "packages/node"

@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2019",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "jsx": "react-jsx",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "baseUrl": ".",
+    "paths": {
+      "@aiur-io/core": ["packages/core/src/index.ts"],
+      "@aiur-io/react": ["packages/react/src"],
+      "@aiur-io/next": ["packages/next/src"],
+      "aiur-io": ["packages/aiur-io/src"]
+    }
+  },
+  "include": ["packages/**/*", "docs/**/*", "tests/**/*.test.ts"]
+}
